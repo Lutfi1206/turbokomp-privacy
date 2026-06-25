@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gizlilik Politikası - Turbokomp</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #333;
+            background: #f9f9f9;
+        }
+        h1 {
+            color: #1f6feb;
+            border-bottom: 2px solid #1f6feb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2d3555;
+            margin-top: 30px;
+        }
+        .lang-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .lang-toggle a {
+            text-decoration: none;
+            color: #1f6feb;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 20px;
+            border: 1px solid #1f6feb;
+        }
+        .lang-toggle a.active {
+            background: #1f6feb;
+            color: white;
+        }
+        .lang-section {
+            display: block;
+        }
+        .lang-section[data-lang="en"] {
+            display: none;
+        }
+        hr {
+            margin: 40px 0;
+            border: 0;
+            border-top: 1px solid #ddd;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+            border-top: 1px solid #ddd;
+            padding-top: 20px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🔒 Gizlilik Politikası — Turbokomp</h1>
+<p><strong>Son güncelleme:</strong> 25 Haziran 2026</p>
+
+<div class="lang-toggle">
+    <a href="#" class="active" onclick="switchLang('tr'); return false;">🇹🇷 Türkçe</a>
+    <a href="#" onclick="switchLang('en'); return false;">🇬🇧 English</a>
+</div>
+
+<!-- TÜRKÇE -->
+<div class="lang-section" data-lang="tr">
+    <h2>📌 Veri Toplama</h2>
+    <p><strong>Turbokomp</strong> uygulaması kullanıcı verilerini <strong>TOPALMAZ</strong> ve sunucularımıza <strong>GÖNDERMEZ</strong>.</p>
+    <p>Uygulamamız tamamen <strong>offline</strong> çalışır. Hiçbir kişisel bilginiz, hesaplama sonucunuz veya girdiğiniz değer internet üzerinden paylaşılmaz.</p>
+
+    <h2>📁 Yerel Depolama</h2>
+    <p>Uygulama aşağıdaki verileri sadece <strong>cihazınızda</strong> saklar:</p>
+    <ul>
+        <li>Hesaplama sonuçlarınız</li>
+        <li>Kaydettiğiniz hesaplama kayıtları (.txt dosyaları)</li>
+        <li>Uygulama ayarları (tema seçimi: Koyu/Açık)</li>
+    </ul>
+    <p>Bu veriler cihazınızın yerel belleğinde saklanır ve asla dışarı gönderilmez.</p>
+
+    <h2>🔐 İzinler</h2>
+    <p>Uygulama aşağıdaki Android izinlerini kullanır:</p>
+    <ul>
+        <li><strong>Depolama İzni</strong> (WRITE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE): Hesaplama kayıtlarını cihazınıza kaydetmek/okumak için kullanılır.</li>
+        <li><strong>İnternet İzni</strong> (INTERNET): Flet framework'ün teknik gereksinimidir. Ancak <strong>hiçbir veri gönderilmez</strong>.</li>
+    </ul>
+
+    <h2>🛡️ Güvenlik</h2>
+    <p>Verileriniz şifrelenmez çünkü hiçbir sunucuya gönderilmemektedir. Tüm veriler cihazınızda saklanır ve sadece siz erişebilirsiniz.</p>
+
+    <h2>👶 Çocukların Gizliliği</h2>
+    <p>Uygulamamız 18 yaş altı kullanıcıları hedeflemez. Profesyonel bir mühendislik aracıdır.</p>
+
+    <h2>📢 Güncellemeler</h2>
+    <p>Bu gizlilik politikası gerektiğinde güncellenebilir. Önemli değişiklikler uygulama içinde duyurulacaktır.</p>
+
+    <h2>📧 İletişim</h2>
+    <p>Sorularınız için:</p>
+    <ul>
+        <li><strong>Email:</strong> <a href="mailto:lutfi.uygun@gmail.com">lutfi.uygun@gmail.com</a></li>
+        <li><strong>Geliştirici:</strong> Lütfi Uygun</li>
+        <li><strong>Uygulama:</strong> Turbokomp v7.1</li>
+    </ul>
+</div>
+
+<!-- İNGİLİZCE -->
+<div class="lang-section" data-lang="en">
+    <h2>📌 Data Collection</h2>
+    <p><strong>Turbokomp</strong> does <strong>NOT</strong> collect or send any user data to our servers.</p>
+    <p>Our application works completely <strong>offline</strong>. No personal information, calculation results, or entered values are shared over the internet.</p>
+
+    <h2>📁 Local Storage</h2>
+    <p>The application stores the following data <strong>ONLY on YOUR DEVICE</strong>:</p>
+    <ul>
+        <li>Your calculation results</li>
+        <li>Saved calculation records (.txt files)</li>
+        <li>Application settings (theme selection: Dark/Light)</li>
+    </ul>
+    <p>This data is stored in your device's local storage and is never sent anywhere.</p>
+
+    <h2>🔐 Permissions</h2>
+    <p>The application uses the following Android permissions:</p>
+    <ul>
+        <li><strong>Storage Permission</strong> (WRITE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE): Used to save/read calculation records to/from your device.</li>
+        <li><strong>Internet Permission</strong> (INTERNET): Technical requirement of the Flet framework. <strong>No data is sent</strong>.</li>
+    </ul>
+
+    <h2>🛡️ Security</h2>
+    <p>Your data is not encrypted because it is never sent to any server. All data is stored on your device and only you can access it.</p>
+
+    <h2>👶 Children's Privacy</h2>
+    <p>Our application is not targeted at users under 18 years of age. It is a professional engineering tool.</p>
+
+    <h2>📢 Updates</h2>
+    <p>This privacy policy may be updated when necessary. Important changes will be announced within the application.</p>
+
+    <h2>📧 Contact</h2>
+    <p>For questions:</p>
+    <ul>
+        <li><strong>Email:</strong> <a href="mailto:lutfi.uygun@gmail.com">lutfi.uygun@gmail.com</a></li>
+        <li><strong>Developer:</strong> Lütfi Uygun</li>
+        <li><strong>App:</strong> Turbokomp v7.1</li>
+    </ul>
+</div>
+
+<hr>
+
+<div class="footer">
+    <p>© 2026 Lütfi Uygun — Turbokomp</p>
+</div>
+
+<script>
+    function switchLang(lang) {
+        document.querySelectorAll('.lang-section').forEach(el => {
+            el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+        });
+        document.querySelectorAll('.lang-toggle a').forEach(el => {
+            el.classList.toggle('active', el.textContent.includes(lang === 'tr' ? 'Türkçe' : 'English'));
+        });
+        // URL hash'ini güncelle
+        window.location.hash = lang;
+    }
+
+    // Sayfa yüklendiğinde hash'e göre dil seç
+    document.addEventListener('DOMContentLoaded', function() {
+        const hash = window.location.hash.replace('#', '');
+        if (hash === 'en' || hash === 'tr') {
+            switchLang(hash);
+        }
+    });
+</script>
+
+</body>
+</html>
